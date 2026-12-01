@@ -21,13 +21,13 @@
     <button class="ic menu" aria-label="Menu" data-menu><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a href="#top" class="logo"><img src="assets/logo/inkbox-logo.svg" alt="InkBox"></a>
     <div class="hd-icons">
-      <button class="ic" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="ic" aria-label="Search" data-search-open><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <button class="ic" aria-label="Cart" data-cart-open><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg><i data-cart-count>0</i></button>
       <a class="ic" href="#" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
     </div>
   </div>
   <nav class="wrap hd-row2" aria-label="Main">
-    <div class="nav-l"><a href="#">Store</a><a href="#series">Printers</a><a href="#series">Ink &amp; Toner</a><a href="#series">Paper</a><a href="#series">Stationery</a><a href="#scenes">School</a><a href="#deals" class="hot">🔥 Hot Deals</a><a href="#scenes">Scenarios</a></div>
+    <div class="nav-l"><a href="#">Store</a><a href="#series">Printers</a><a href="#series">Ink &amp; Toner</a><a href="#series">Paper</a><a href="#series">Stationery</a><a href="#finder">Printer Finder</a><a href="#deals" class="hot">🔥 Hot Deals</a><a href="#scenes">Scenarios</a></div>
     <div class="nav-r"><a href="#business">Business</a><a href="#">Support</a><a href="#store">Visit the Store</a></div>
   </nav>
 </header>
@@ -71,6 +71,19 @@
 </section>
 
 <!-- Series with tabs -->
+<!-- Printer Finder quiz -->
+<section class="wrap sec" id="finder">
+  <div class="pf" data-pf>
+    <div class="pf-side">
+      <span class="pf-kick">Printer Finder</span>
+      <h2>Which printer is right for you?</h2>
+      <p>Answer three quick questions and we'll match you with the right printer, and show what it costs to run.</p>
+      <div class="pf-steps" data-pf-steps><i class="on"></i><i></i><i></i></div>
+    </div>
+    <div class="pf-main" data-pf-main></div>
+  </div>
+</section>
+
 <section class="wrap sec" id="series">
   <h2 class="st">Explore InkBox Best Sellers</h2>
   <div class="tabs" data-tabs><button class="on" data-t="printers">Printers</button><button data-t="ink">Ink &amp; Toner</button><button data-t="paper">Paper</button><button data-t="stationery">Stationery</button></div>
@@ -87,6 +100,37 @@
 <section class="wrap sec" id="scenes">
   <div class="st-row"><h2 class="st">Shop by Scene</h2><p class="st-sub">Tap the dots to shop the look</p></div>
   <div class="shop-scene" data-shopscene></div>
+</section>
+
+<!-- Ink Finder + Savings calculator -->
+<section class="wrap sec" id="tools">
+  <div class="st-row"><h2 class="st">Smart Tools</h2><p class="st-sub">Find the right ink. See what you save.</p></div>
+  <div class="tools">
+    <div class="tool ink-tool" id="ink-finder">
+      <span class="tool-kick">Ink Finder</span>
+      <h3>The right ink, first time.</h3>
+      <p>Type your printer model. We'll show only the ink, toner and paper that fit.</p>
+      <div class="if-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" placeholder="e.g. IT-310, ML-210, CL-450" aria-label="Printer model" autocomplete="off" data-if-input>
+        <button class="if-clear" data-if-clear aria-label="Clear">×</button></div>
+      <div class="if-sugg" data-if-sugg></div>
+      <div class="if-chips"><span>Popular:</span><button data-model="IT-310">IT-310</button><button data-model="ML-210">ML-210</button><button data-model="CL-450">CL-450</button><button data-model="PT-610">PT-610</button></div>
+      <div class="if-res" data-if-res></div>
+    </div>
+    <div class="tool save-tool">
+      <span class="tool-kick">Savings Calculator</span>
+      <h3>Ink tank vs cartridges</h3>
+      <label class="sv-row"><span>Pages you print a month</span><b data-sv-pages>200</b></label>
+      <input type="range" min="20" max="1500" step="10" value="200" data-sv-range aria-label="Pages a month">
+      <div class="sv-mix" data-sv-mix><button data-mix="0" class="on">Mostly black</button><button data-mix="1">Some colour</button><button data-mix="2">Lots of colour</button></div>
+      <div class="sv-bars">
+        <div><span>Cartridge printer</span><i><b data-sv-bar="c"></b></i><em data-sv-c>Rs 0</em></div>
+        <div><span>InkBox ink tank</span><i><b data-sv-bar="t"></b></i><em data-sv-t>Rs 0</em></div>
+      </div>
+      <div class="sv-out"><div><small>You save every year</small><strong data-sv-save>Rs 0</strong></div><div><small>Pays for itself in</small><strong data-sv-pay>–</strong></div></div>
+      <p class="sample">Sample running costs for the design preview; real rates come from InkBox's prices.</p>
+    </div>
+  </div>
 </section>
 </div>
 
@@ -168,6 +212,10 @@
 <div class="toast" data-toast role="status"></div>
 <script src="assets/js/ak.js"></script>
 <script src="assets/js/modern.js"></script>
+<div class="srch" data-srch aria-hidden="true"><div class="srch-in">
+  <div class="srch-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Search products or type your printer model…" data-srch-input aria-label="Search"><button data-srch-close aria-label="Close">Esc</button></div>
+  <div class="srch-res" data-srch-res></div></div></div>
 <script src="assets/js/scenes.js"></script>
+<script src="assets/js/tools.js"></script>
 </body>
 </html>
