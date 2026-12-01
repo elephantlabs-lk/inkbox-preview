@@ -7,214 +7,153 @@
 <meta name="description" content="Shop printers, ink, toner, paper and stationery online. Genuine products, warranty and island-wide delivery.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="assets/logo/inkbox-icon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/ak.css">
 </head>
 <body>
 
-<div class="preview-ribbon">Design preview · sample products, prices and ratings · images are AI-generated and illustrative</div>
+<div class="ribbon">Design preview · sample products, prices and content · images are AI-generated and illustrative · <a href="classic.html">see the classic design</a></div>
+<div class="topbar"><span data-rotator><b class="on">Free island-wide delivery on orders over Rs 10,000</b><b>Back to school: up to 20% off notebooks, pens &amp; bags</b><b>Pay by card, bank transfer or cash on delivery</b></span></div>
 
-<!-- Promo bar -->
-<div class="promo">
-  <div class="promo-track" data-rotator>
-    <span class="on">Free island-wide delivery on orders over <b>Rs 10,000</b></span>
-    <span>Back to school: up to <b>20% off</b> notebooks, pens &amp; bags</span>
-    <span>Pay by card, bank transfer or <b>cash on delivery</b></span>
-  </div>
-</div>
-
-<!-- Header -->
-<header class="hdr" id="top">
-  <div class="wrap hdr-in">
-    <button class="icon-btn menu-btn" aria-label="Menu" data-menu>
-      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <a href="#top" class="logo" aria-label="InkBox home"><img src="assets/logo/inkbox-logo.svg" alt="InkBox"></a>
-    <nav class="nav" aria-label="Main">
-      <div class="nav-item"><a href="#printers">Printers</a>
-        <div class="mega">
-          <div class="mega-col"><h4>By type</h4><a href="#">Ink tank printers</a><a href="#">Laser printers</a><a href="#">All-in-one printers</a><a href="#">Photo printers</a><a href="#">Label printers</a></div>
-          <div class="mega-col"><h4>By need</h4><a href="#">Home &amp; students</a><a href="#">Small office</a><a href="#">Business &amp; high volume</a><a href="#">Wireless &amp; mobile printing</a></div>
-          <a class="mega-card" href="#printers"><img src="images/products/ink-tank-printer.webp" alt=""><span>Ink tank printers<small>Print thousands of pages per refill</small></span></a>
-        </div></div>
-      <div class="nav-item"><a href="#ink">Ink &amp; Toner</a>
-        <div class="mega">
-          <div class="mega-col"><h4>Shop</h4><a href="#">Ink bottles</a><a href="#">Ink cartridges</a><a href="#">Laser toner</a><a href="#">Drums &amp; parts</a></div>
-          <div class="mega-col"><h4>Help</h4><a href="#ink-finder">Find ink for my printer</a><a href="#">Refill guide</a><a href="#">Recycle old cartridges</a></div>
-          <a class="mega-card" href="#ink"><img src="images/products/ink-bottles.webp" alt=""><span>Ink finder<small>Type your printer model, get the right ink</small></span></a>
-        </div></div>
-      <div class="nav-item"><a href="#paper">Paper</a></div>
-      <div class="nav-item"><a href="#stationery">Stationery</a></div>
-      <div class="nav-item"><a href="#school">School</a></div>
-      <div class="nav-item"><a href="#business">For Business</a></div>
-      <div class="nav-item"><a href="#deals" class="hot">Deals</a></div>
-    </nav>
-    <div class="hdr-actions">
-      <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input type="search" placeholder="Search printers, ink, pens…" aria-label="Search"></label>
-      <a class="icon-btn" href="#" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
-      <button class="icon-btn cart-btn" aria-label="Cart" data-cart-open><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg>
-        <span class="cart-count" data-cart-count>0</span></button>
+<header class="hd" id="top">
+  <div class="wrap hd-row1">
+    <button class="ic menu" aria-label="Menu" data-menu><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a href="#top" class="logo"><img src="assets/logo/inkbox-logo.svg" alt="InkBox"></a>
+    <div class="hd-icons">
+      <button class="ic" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="ic" aria-label="Cart" data-cart-open><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg><i data-cart-count>0</i></button>
+      <a class="ic" href="#" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
     </div>
   </div>
+  <nav class="wrap hd-row2" aria-label="Main">
+    <div class="nav-l"><a href="#">Store</a><a href="#series">Printers</a><a href="#series">Ink &amp; Toner</a><a href="#series">Paper</a><a href="#series">Stationery</a><a href="#scenes">School</a><a href="#deals" class="hot">🔥 Hot Deals</a><a href="#scenes">Scenarios</a></div>
+    <div class="nav-r"><a href="#business">Business</a><a href="#">Support</a><a href="#store">Visit the Store</a></div>
+  </nav>
 </header>
 
 <main>
-<!-- Hero carousel -->
-<section class="hero wrap" aria-roledescription="carousel">
-  <div class="slides" data-hero>
-    <article class="slide on" style="--bg:#E9EEF6">
-      <img class="slide-img" src="images/hero-desk.webp" alt="White ink tank printer on a wooden desk with stationery and ink bottles">
-      <div class="slide-copy">
-        <p class="eyebrow">New · Ink tank printers</p>
-        <h1>Print more.<br>Worry less.</h1>
-        <p>Refillable ink tank printers that print thousands of pages before you need more ink. Delivered to your door.</p>
-        <div class="btns"><a class="btn" href="#printers">Shop printers</a><a class="btn ghost" href="#ink-finder">Find my ink</a></div>
-      </div>
-    </article>
-    <article class="slide" style="--bg:#FDECC3">
-      <img class="slide-img" src="images/hero-school.webp" alt="Colourful school stationery on a desk">
-      <div class="slide-copy">
-        <p class="eyebrow">Back to school 2027</p>
-        <h1>Everything for<br>the new term.</h1>
-        <p>Notebooks, pens, bags, geometry sets and more. Ready-made school lists for every grade.</p>
-        <div class="btns"><a class="btn" href="#school">Shop school</a><a class="btn ghost" href="#school">Upload a school list</a></div>
-      </div>
-    </article>
-    <article class="slide dark" style="--bg:#0B1020">
-      <img class="slide-img" src="images/hero-office.webp" alt="Laser printer in a modern office">
-      <div class="slide-copy">
-        <p class="eyebrow">InkBox for Business</p>
-        <h1>Your office,<br>always stocked.</h1>
-        <p>Bulk prices on paper, toner and supplies, monthly invoices and a named account manager.</p>
-        <div class="btns"><a class="btn" href="#business">Get a business quote</a><a class="btn ghost" href="#business">How it works</a></div>
-      </div>
-    </article>
-  </div>
-  <div class="hero-ui">
-    <button class="round" aria-label="Previous" data-hero-prev><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
-    <div class="dots" data-hero-dots></div>
-    <button class="round" aria-label="Next" data-hero-next><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
-  </div>
+<!-- Full-bleed hero -->
+<section class="hero" data-hero>
+  <article class="sl on dark" style="--bg:#060a1c"><img src="images/ak/hero-printer.webp" alt="">
+    <div class="wrap sl-copy"><h1>InkTank Pro Series</h1><p>Thousands of pages from one set of bottles. Print more, worry less.</p><a class="pill w" href="#series">Shop Now</a></div></article>
+  <article class="sl" style="--bg:#e8f1ff"><img src="images/ak/hero-store.webp" alt="">
+    <div class="wrap sl-copy"><h1>InkBox Store<br>Colombo</h1><p>Try printers, find your ink and pick up your order. Free setup help for every printer.</p><a class="pill" href="#store">Learn More</a></div></article>
+  <article class="sl" style="--bg:#fde9c4"><img src="images/ak/hero-school.webp" alt="">
+    <div class="wrap sl-copy"><h1>Back to School,<br>in One Box</h1><p>Everything on the list, delivered. Up to 20% off notebooks, pens and bags.</p><a class="pill" href="#scenes">Shop Now</a></div></article>
+  <div class="hero-dots" data-dots></div>
+  <button class="hero-pause" aria-label="Pause" data-pause><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
 </section>
 
-<!-- Trust strip -->
-<section class="wrap trust">
-  <div><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><b>100% genuine</b><span>Original products only</span></div>
-  <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg><b>Island-wide delivery</b><span>Colombo next day</span></div>
-  <div><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><b>Secure payments</b><span>Card, bank or cash on delivery</span></div>
-  <div><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M21 4v5h-5"/><path d="M12 8v4l3 2"/></svg><b>Warranty &amp; support</b><span>Printer setup help included</span></div>
+<div class="grey">
+<!-- Feature grid -->
+<section class="wrap feat">
+  <a class="fc dark" href="#"><img src="images/ak/f-inktank.webp" alt="" loading="lazy"><div><h2>InkTank 3-in-1 Wi-Fi Printer</h2><p>Print, copy and scan from your phone. Refill in seconds.</p><span class="pill w">Shop Now</span></div></a>
+  <a class="fc" href="#"><img src="images/ak/f-laser.webp" alt="" loading="lazy"><div><h2>All-in-One Colour Laser:<br>Fast. Sharp. Office-Ready.</h2><p>Save Rs 12,000 this week only.</p><span class="pill">Shop Now</span></div></a>
+  <a class="fc dark" href="#"><img src="images/ak/f-ink.webp" alt="" loading="lazy"><div><h2>Genuine Ink &amp; Toner</h2><p>The right ink, first time. Find yours in seconds.</p><span class="pill w">Find My Ink</span></div></a>
+  <a class="fc dark" href="#"><img src="images/ak/f-photo.webp" alt="" loading="lazy"><div><h2>Photo Printing at Home</h2><p>Glossy photo paper and printers for prints that last.</p><span class="pill w">Shop Now</span></div></a>
+  <a class="fc" href="#"><img src="images/ak/f-school.webp" alt="" loading="lazy"><div><h2>Back to School 2027</h2><p>Notebooks, pens, bags and geometry sets for every grade.</p><span class="pill">Shop Now</span></div></a>
+  <a class="fc dark" href="#"><img src="images/ak/f-office.webp" alt="" loading="lazy"><div><h2>Office Essentials</h2><p>Paper, files and desk supplies, delivered every month.</p><span class="pill w">Shop Now</span></div></a>
 </section>
 
 <!-- Categories -->
-<section class="wrap block" id="categories">
-  <div class="block-head"><h2>Shop by category</h2><a href="#" class="more">All categories →</a></div>
+<section class="wrap sec">
+  <h2 class="st">Explore InkBox's Top Products By Category</h2>
   <div class="cats" data-cats></div>
 </section>
 
-<!-- Best sellers -->
-<section class="wrap block" id="printers">
-  <div class="block-head"><h2>Best sellers</h2>
-    <div class="tabs" role="tablist" data-tabs>
-      <button class="on" data-tab="all">All</button><button data-tab="printers">Printers</button><button data-tab="ink">Ink &amp; toner</button><button data-tab="stationery">Stationery</button></div>
-  </div>
-  <div class="rail" data-rail="best"></div>
+<!-- Series with tabs -->
+<section class="wrap sec" id="series">
+  <h2 class="st">Explore InkBox Best Sellers</h2>
+  <div class="tabs" data-tabs><button class="on" data-t="printers">Printers</button><button data-t="ink">Ink &amp; Toner</button><button data-t="paper">Paper</button><button data-t="stationery">Stationery</button></div>
+  <div class="series" data-series></div>
 </section>
 
-<!-- Ink finder feature -->
-<section class="wrap block" id="ink-finder">
-  <div class="finder" id="ink">
-    <div class="finder-copy">
-      <p class="eyebrow">Ink finder</p>
-      <h2>The right ink,<br>first time.</h2>
-      <p>Type your printer model and we'll show only the ink and toner that fit. No guessing, no returns.</p>
-      <form class="finder-form" data-finder>
-        <input type="text" placeholder="e.g. ink tank 3-in-1, laser M-series…" aria-label="Printer model">
-        <button class="btn">Find ink</button>
-      </form>
-      <p class="finder-result" data-finder-result></p>
-      <div class="cmyk-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    </div>
-    <div class="finder-img"><img src="images/products/ink-bottles.webp" alt="Cyan, magenta, yellow and black ink bottles"></div>
-  </div>
+<!-- Deals: product cards -->
+<section class="wrap sec" id="deals">
+  <div class="st-row"><h2 class="st">Hot Deals <span class="timer" data-timer>Ends in <b>--</b></span></h2><a class="more" href="#">View All <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></a></div>
+  <div class="prods" data-prods></div>
 </section>
 
-<!-- Deals -->
-<section class="wrap block" id="deals">
-  <div class="block-head"><h2>Deals of the week <span class="timer" data-timer>Ends in <b>--</b></span></h2><a href="#" class="more">All deals →</a></div>
-  <div class="rail" data-rail="deals"></div>
+<!-- Scenes accordion -->
+<section class="wrap sec" id="scenes">
+  <h2 class="st">Scene Recommendation</h2>
+  <div class="scenes" data-scenes></div>
 </section>
+</div>
 
-<!-- Shop by need -->
-<section class="wrap block" id="school">
-  <div class="block-head"><h2>Made for how you work</h2></div>
-  <div class="needs" data-needs></div>
-</section>
-
-<!-- Business -->
-<section class="wrap block" id="business">
-  <div class="biz">
+<!-- Brand band -->
+<section class="band" id="business">
+  <div class="wrap band-in">
+    <h2>Everything You Print and Write, Delivered to Your Door</h2>
     <div>
-      <p class="eyebrow">InkBox for Business</p>
-      <h2>Buy for the office,<br>the smart way.</h2>
-      <ul class="ticks">
-        <li>Bulk prices on paper, toner and everyday supplies</li>
-        <li>Monthly invoice and purchase order support</li>
-        <li>Low-stock reminders before you run out</li>
-        <li>Printer setup and repair for your whole office</li>
-      </ul>
-      <a class="btn" href="#">Request a business quote</a>
-    </div>
-    <div class="biz-stats">
-      <div><b>1 day</b><span>Delivery in Colombo for business orders</span></div>
-      <div><b>1 invoice</b><span>A month, for every branch</span></div>
-      <div><b>1 contact</b><span>A named account manager on WhatsApp</span></div>
+      <p>InkBox is a Sri Lankan printer and stationery store, online and in Colombo. We sell genuine printers, ink, toner, paper and stationery for homes, schools, offices and businesses, with setup help and warranty on every printer.</p>
+      <div class="stats">
+        <div><b>3,000+</b><span>Products in stock</span></div>
+        <div><b>25</b><span>Districts delivered to</span></div>
+        <div><b>1 day</b><span>Delivery in Colombo</span></div>
+        <div><b>100%</b><span>Genuine products</span></div>
+        <div><b>7 days</b><span>Setup help on WhatsApp</span></div>
+      </div>
+      <p class="sample">Sample figures for the design preview.</p>
     </div>
   </div>
 </section>
 
-<!-- New arrivals -->
-<section class="wrap block" id="stationery">
-  <div class="block-head"><h2>New arrivals</h2><a href="#" class="more">See all →</a></div>
-  <div class="rail" data-rail="new"></div>
-</section>
-
-<!-- Newsletter -->
-<section class="wrap block" id="paper">
-  <div class="news">
-    <div><h2>Get 10% off your first order</h2><p>Deals, new arrivals and back-to-school offers. No spam, unsubscribe any time.</p></div>
-    <form data-news><input type="email" placeholder="Your email address" aria-label="Email" required><button class="btn">Subscribe</button></form>
+<!-- Technology carousel -->
+<section class="tech">
+  <div class="wrap"><div class="tech-track" data-tech></div>
+    <div class="tech-ui"><div class="bars" data-bars></div><div><button class="rnd" data-tprev aria-label="Previous"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button class="rnd" data-tnext aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
   </div>
 </section>
-</main>
 
-<footer class="ftr">
-  <div class="wrap ftr-grid">
-    <div class="ftr-brand"><img src="assets/logo/inkbox-logo-white.svg" alt="InkBox">
-      <p>Printers, ink, paper and stationery, delivered across Sri Lanka.</p>
-      <p class="ftr-contact">hello@inkbox.lk · +94 XX XXX XXXX<br>Colombo, Sri Lanka</p></div>
-    <div><h4>Shop</h4><a href="#">Printers</a><a href="#">Ink &amp; toner</a><a href="#">Paper</a><a href="#">Stationery</a><a href="#">School</a><a href="#">Deals</a></div>
-    <div><h4>Help</h4><a href="#">Track my order</a><a href="#">Delivery</a><a href="#">Returns &amp; warranty</a><a href="#">Ink finder</a><a href="#">Contact us</a></div>
-    <div><h4>InkBox</h4><a href="#">About us</a><a href="#">For business</a><a href="#">Visit our shop</a><a href="#">Careers</a></div>
+<div class="grey">
+<!-- Recommended by -->
+<section class="wrap sec">
+  <h2 class="st">Recommended By</h2>
+  <div class="recs" data-recs></div>
+  <p class="sample">Sample creator content for the design preview: real creators are chosen with InkBox.</p>
+</section>
+
+<!-- Store -->
+<section class="wrap sec split" id="store">
+  <div class="split-t"><h2>InkBox × Colombo<br>Experience it live!</h2><p>Try printers before you buy, find the right ink for your model and get free printer setup. Pick up online orders the same day.</p><a class="lm" href="#">Learn More <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></a></div>
+  <div class="split-i"><img src="images/ak/hero-store.webp" alt="" loading="lazy"></div>
+</section>
+
+<!-- Membership -->
+<section class="wrap sec split rev">
+  <div class="split-i card-stage"><div class="mcard"><img src="assets/logo/inkbox-logo-white.svg" alt=""><span>InkBox Rewards</span><i class="cm"><i></i><i></i><i></i><i></i></i></div></div>
+  <div class="split-t"><h2>Join InkBox Rewards</h2><p>Earn points on every order, get ink refill reminders before you run out, and early access to back-to-school deals.</p><a class="lm" href="#">Learn More <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></a></div>
+</section>
+</div>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="news">
+      <div><p class="small">Subscribe now to get a gift with your first order!</p><h3>Get 10% Off Your First Purchase</h3>
+        <form class="nf" data-news><input type="email" placeholder="Email address" aria-label="Email" required><button>Sign Up</button></form>
+        <label class="chk"><input type="checkbox"> Get news, offers and back-to-school reminders from InkBox. Unsubscribe any time.</label></div>
+      <div class="perks"><h4>Your Rewards Perks</h4><p>Earn points on every order</p><p>Ink refill reminders</p><p>Members-only prices</p><p>Birthday discount</p><p>Priority printer support</p></div>
+      <div class="perks"><h4>For Business</h4><p>Bulk prices</p><p>Monthly invoices</p><p>Named account manager</p></div>
+    </div>
+    <h4 class="buy">Buy on the InkBox Store</h4>
+    <div class="trust"><span>🚚 Island-wide delivery</span><span>↩ 7-day easy returns</span><span>🛡 Manufacturer warranty</span><span>💬 Setup help on WhatsApp</span></div>
+    <div class="cols">
+      <div><h4>Products</h4><a href="#">Printers</a><a href="#">Ink &amp; Toner</a><a href="#">Paper</a><a href="#">Stationery</a><a href="#">School</a></div>
+      <div><h4>Explore</h4><a href="#">About InkBox</a><a href="#">InkBox Store Colombo</a><a href="#">InkBox Rewards</a><a href="#">For Business</a></div>
+      <div><h4>Support</h4><a href="#">Track My Order</a><a href="#">Delivery</a><a href="#">Returns &amp; Warranty</a><a href="#">Ink Finder</a></div>
+      <div><h4>Contact Us</h4><a href="#">hello@inkbox.lk</a><a href="#">+94 XX XXX XXXX</a><a href="#">Colombo, Sri Lanka</a></div>
+    </div>
+    <div class="ft-bot"><img src="assets/logo/inkbox-logo-white.svg" alt="InkBox"><span>© 2026 InkBox · Website by ElephantLabs</span><span class="pay"><i>Visa</i><i>Mastercard</i><i>Amex</i><i>Bank transfer</i><i>Cash on delivery</i></span></div>
   </div>
-  <div class="wrap ftr-pay">
-    <div class="pay"><span>Visa</span><span>Mastercard</span><span>Amex</span><span>Bank transfer</span><span>Cash on delivery</span></div>
-    <p>© 2026 InkBox · Website by ElephantLabs</p>
-  </div>
-  <div class="cmyk-bar foot" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 </footer>
 
-<!-- Cart drawer -->
 <aside class="drawer" data-drawer aria-label="Cart">
-  <div class="drawer-head"><h3>Your cart</h3><button class="icon-btn" aria-label="Close" data-cart-close><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-  <div class="drawer-body" data-cart-items><p class="empty">Your cart is empty.</p></div>
-  <div class="drawer-foot"><div class="sub"><span>Subtotal</span><b data-cart-total>Rs 0</b></div>
-    <div class="ship" data-ship></div>
-    <button class="btn block-btn">Checkout</button></div>
+  <div class="dr-h"><h3>Your Cart</h3><button class="ic" data-cart-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="dr-b" data-cart-items></div>
+  <div class="dr-f"><div class="sub"><span>Subtotal</span><b data-cart-total>Rs 0</b></div><div class="ship" data-ship></div><button class="pill block">Checkout</button></div>
 </aside>
 <div class="scrim" data-scrim></div>
-
 <a class="wa" href="#" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.8 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c.6 1.2 1.6 2.1 2.8 2.7l.6-.6c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5 0 1-.8 1.8-1.9 1.8-2.9-.3-5.6-3-5.9-5.9 0-.4.1-1.1.4-1.8z"/></svg></a>
-
-<script src="assets/js/site.js"></script>
+<script src="assets/js/ak.js"></script>
 </body>
 </html>
