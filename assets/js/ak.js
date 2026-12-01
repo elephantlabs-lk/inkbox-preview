@@ -85,7 +85,7 @@ function draw() {
   const left = FREE - tot; $('[data-ship]').innerHTML = (left > 0 ? `Add <b>${rs(left)}</b> more for free delivery` : '<b>Free island-wide delivery unlocked</b>') + `<div class="bar"><i style="width:${Math.min(100, tot / FREE * 100)}%"></i></div>`;
 }
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-add]'); if (!b) return; const id = +b.dataset.add; cart.set(id, (cart.get(id) || 0) + 1); draw();
-  b.textContent = 'Added ✓'; b.classList.add('done'); setTimeout(() => { b.textContent = 'Add to Cart'; b.classList.remove('done'); }, 1400); open(true); });
+  b.textContent = 'Added ✓'; b.classList.add('done'); setTimeout(() => { b.textContent = 'Add to Cart'; b.classList.remove('done'); }, 1400); document.dispatchEvent(new CustomEvent('cart:add', { detail: { btn: b, product: PRODUCTS.find((p) => p.id === id) } })); });
 draw();
 $('[data-news]').addEventListener('submit', (e) => { e.preventDefault(); e.target.outerHTML = '<p style="font-weight:600">Thanks! Your 10% code is on its way.</p>'; });
 // Deal countdown (to next Sunday midnight)
