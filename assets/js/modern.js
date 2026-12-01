@@ -104,7 +104,7 @@
     t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2600);
   }
   document.addEventListener('cart:add', (e) => {
-    const { btn, product } = e.detail, src = btn.closest('.pc').querySelector('.im img'), a = src.getBoundingClientRect(), b = cartBtn.getBoundingClientRect();
+    const { btn, product } = e.detail, src = btn.closest('.pc, .hs-pop, .ss-item').querySelector('img'), a = src.getBoundingClientRect(), b = cartBtn.getBoundingClientRect();
     const img = `images/products/${product.img}.webp`;
     if (!reduce) {
       const f = document.createElement('img'); f.src = src.src; f.className = 'flyer';

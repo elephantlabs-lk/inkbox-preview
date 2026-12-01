@@ -40,8 +40,6 @@ series('printers');
 $$('[data-tabs] button').forEach((b) => b.onclick = () => { $$('[data-tabs] button').forEach((x) => x.classList.toggle('on', x === b)); series(b.dataset.t); });
 $('[data-prods]').innerHTML = PRODUCTS.map((p) => `<div class="pc"><div class="im"><span class="off">-${Math.round((1 - p.price / p.was) * 100)}%</span><img src="${P}${p.img}.webp" alt="${p.name}" loading="lazy"></div>
   <h3>${p.name}</h3><div class="rt"><i>★★★★★</i> ${p.rating} (${p.n})</div><div class="pr"><b>${rs(p.price)}</b><s>${rs(p.was)}</s></div><button class="add" data-add="${p.id}">Add to Cart</button></div>`).join('');
-$('[data-scenes]').innerHTML = SCENES.map(([i, t, d, c], k) => `<div class="scn${k === 0 ? ' on' : ''}"><img src="${AK}${i}.webp" alt="" loading="lazy"><div><div><h3>${t}</h3><p>${d}</p></div><a class="pill w" href="#">${c}</a></div></div>`).join('');
-$$('.scn').forEach((s) => s.addEventListener('click', () => $$('.scn').forEach((x) => x.classList.toggle('on', x === s))));
 $('[data-tech]').innerHTML = TECH.map(([i, t, d]) => `<div class="tc"><div class="ti"><img src="${AK}${i}.webp" alt="" loading="lazy"></div><h3>${t}</h3><p>${d}</p></div>`).join('');
 $('[data-recs]').innerHTML = RECS.map(([i, who, what, q]) => `<div class="rc"><div class="ri"><img src="${AK}${i}.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div>
   <div class="rt"><small>${who}</small><u>${what}</u><blockquote>${q}</blockquote></div></div>`).join('');
@@ -85,7 +83,7 @@ function draw() {
   const left = FREE - tot; $('[data-ship]').innerHTML = (left > 0 ? `Add <b>${rs(left)}</b> more for free delivery` : '<b>Free island-wide delivery unlocked</b>') + `<div class="bar"><i style="width:${Math.min(100, tot / FREE * 100)}%"></i></div>`;
 }
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-add]'); if (!b) return; const id = +b.dataset.add; cart.set(id, (cart.get(id) || 0) + 1); draw();
-  b.textContent = 'Added ✓'; b.classList.add('done'); setTimeout(() => { b.textContent = 'Add to Cart'; b.classList.remove('done'); }, 1400); document.dispatchEvent(new CustomEvent('cart:add', { detail: { btn: b, product: PRODUCTS.find((p) => p.id === id) } })); });
+  const old = b.innerHTML; b.textContent = b.classList.contains('ss-add') ? '✓' : 'Added ✓'; b.classList.add('done'); setTimeout(() => { b.innerHTML = old; b.classList.remove('done'); }, 1400); document.dispatchEvent(new CustomEvent('cart:add', { detail: { btn: b, product: PRODUCTS.find((p) => p.id === id) } })); });
 draw();
 $('[data-news]').addEventListener('submit', (e) => { e.preventDefault(); e.target.outerHTML = '<p style="font-weight:600">Thanks! Your 10% code is on its way.</p>'; });
 // Deal countdown (to next Sunday midnight)
