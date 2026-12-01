@@ -134,4 +134,5 @@
   range.addEventListener('input', calc);
   $$('[data-sv-mix] button').forEach((b) => b.onclick = () => { mix = +b.dataset.mix; $$('[data-sv-mix] button').forEach((x) => x.classList.toggle('on', x === b)); calc(); });
   calc();
+  if (typeof draw === 'function') draw(); // re-draw the saved cart now that all products are known
 })();

@@ -145,4 +145,12 @@
   // 11. Section titles + product rows reveal (titles get their own trigger)
   const tio = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); tio.unobserve(en.target); } }), { threshold: 0.2 });
   $$('.st').forEach((s) => { if (!s.closest('.rv')) { s.classList.add('rv'); tio.observe(s); } });
+
+  // Sample product page: printer cards, images and titles open product.html
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('button, .wish')) return;
+    const c = e.target.closest('.pc .im, .pc h3, .sc');
+    if (c) { e.preventDefault(); location.href = 'product.html'; }
+  });
+  $$('.pc .im, .pc h3').forEach((el) => (el.style.cursor = 'pointer'));
 })();

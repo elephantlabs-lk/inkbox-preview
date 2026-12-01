@@ -72,11 +72,11 @@ const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersec
 $$('.fc, .sec, .band-in, .tech .wrap, .news').forEach((el) => { el.classList.add('rv'); io.observe(el); });
 
 // ---------- Cart ----------
-const cart = new Map(), FREE = 10000, drawer = $('[data-drawer]'), scrim = $('[data-scrim]');
+const cart = new Map(JSON.parse(localStorage.getItem('ib-cart') || '[]')), FREE = 10000, drawer = $('[data-drawer]'), scrim = $('[data-scrim]');
 const open = (o) => { drawer.classList.toggle('open', o); scrim.classList.toggle('on', o); };
 $('[data-cart-open]').onclick = () => open(true); $('[data-cart-close]').onclick = scrim.onclick = () => open(false);
 function draw() {
-  const ls = [...cart].map(([id, q]) => [PRODUCTS.find((p) => p.id === id), q]);
+  const ls = [...cart].map(([id, q]) => [PRODUCTS.find((p) => p.id === id), q]).filter(([p]) => p); localStorage.setItem('ib-cart', JSON.stringify([...cart]));
   const tot = ls.reduce((a, [p, q]) => a + p.price * q, 0), cnt = ls.reduce((a, [, q]) => a + q, 0);
   $('[data-cart-items]').innerHTML = ls.length ? ls.map(([p, q]) => `<div class="ln"><img src="${P}${p.img}.webp" alt=""><div><b>${p.name}</b><small>${rs(p.price)}</small></div><b>× ${q}</b></div>`).join('') : '<p class="empty">Your cart is empty.</p>';
   $('[data-cart-total]').textContent = rs(tot); $('[data-cart-count]').textContent = cnt;
